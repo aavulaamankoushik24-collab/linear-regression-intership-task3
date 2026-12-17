@@ -65,5 +65,5 @@ Analyzed regression coefficients and intercepts to understand the relationships 
 - Data visualization
 - Model interpretation
 
-## Author🧑🏻‍💻
+## Author :AMAN KOUSHIK🧑🏻‍💻
 AI & ML Internship Participant
